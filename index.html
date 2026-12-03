@@ -1,0 +1,294 @@
+```html
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>จำลองภัยพิบัติในประเทศไทย</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">🌏 THAILAND DISASTER SIMULATOR</div>
+    <button id="languageBtn">English</button>
+</header>
+
+<nav class="main-nav">
+    <a href="#home" id="navHome">หน้าแรก</a>
+    <a href="#knowledge" id="navKnowledge">ความรู้ภัยพิบัติ</a>
+    <a href="#thailand" id="navThailand">ภัยพิบัติในประเทศไทย</a>
+    <a href="#world" id="navWorld">ภัยพิบัติทั่วโลก</a>
+    <a href="#simulation" id="navSimulation">จำลองสถานการณ์</a>
+    <a href="#safety" id="navSafety">วิธีรับมือ</a>
+</nav>
+
+<main>
+    <section class="hero" id="home">
+        <p class="tag" id="tag">DISASTER KNOWLEDGE & SIMULATION</p>
+        <h1 id="heading">เรียนรู้ภัยพิบัติ<br>เตรียมพร้อมรับมือ</h1>
+        <p id="description">
+            ศึกษาภัยพิบัติที่เกิดขึ้นในประเทศไทยและทั่วโลก
+            พร้อมฝึกการตัดสินใจผ่านสถานการณ์จำลอง
+        </p>
+        <button class="start-btn" id="startBtn">
+            เริ่มเรียนรู้และจำลองสถานการณ์
+        </button>
+    </section>
+
+    <section class="intro-section">
+        <h2 id="introTitle">เกี่ยวกับเว็บไซต์</h2>
+        <p id="introText">
+            เว็บไซต์นี้จัดทำขึ้นเพื่อให้ความรู้เกี่ยวกับภัยพิบัติ
+            ผลกระทบที่อาจเกิดขึ้น และแนวทางการรับมืออย่างเหมาะสม
+            ผ่านข้อมูลความรู้และสถานการณ์จำลอง
+        </p>
+
+        <div class="feature-grid">
+            <div class="feature-card">
+                <span>📚</span>
+                <h3 id="feature1Title">ความรู้ภัยพิบัติ</h3>
+                <p id="feature1Text">เรียนรู้ประเภทและสาเหตุของภัยพิบัติ</p>
+            </div>
+            <div class="feature-card">
+                <span>🌏</span>
+                <h3 id="feature2Title">เหตุการณ์ทั่วโลก</h3>
+                <p id="feature2Text">ศึกษาตัวอย่างภัยพิบัติจากประเทศต่าง ๆ</p>
+            </div>
+            <div class="feature-card">
+                <span>🎮</span>
+                <h3 id="feature3Title">สถานการณ์จำลอง</h3>
+                <p id="feature3Text">ฝึกตัดสินใจผ่านสถานการณ์จำลอง</p>
+            </div>
+            <div class="feature-card">
+                <span>🛡️</span>
+                <h3 id="feature4Title">วิธีรับมือ</h3>
+                <p id="feature4Text">เรียนรู้วิธีเตรียมตัวและปฏิบัติตน</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="content-section" id="knowledge">
+        <h2 id="knowledgeTitle">ความรู้เกี่ยวกับภัยพิบัติ</h2>
+        <p id="knowledgeIntro">
+            ภัยพิบัติคือเหตุการณ์ที่ส่งผลกระทบต่อชีวิต ทรัพย์สิน
+            สังคม และสิ่งแวดล้อม
+        </p>
+
+        <div class="knowledge-grid">
+            <div class="knowledge-card">
+                <div class="knowledge-icon">🌊</div>
+                <h3 id="floodKnowledgeTitle">น้ำท่วม (Flood)</h3>
+                <p id="floodKnowledgeText">
+                    การที่น้ำมีปริมาณมากจนเอ่อล้นเข้าท่วมพื้นที่
+                    ซึ่งอาจเกิดจากฝนตกหนัก น้ำป่า หรือแม่น้ำล้นตลิ่ง
+                </p>
+            </div>
+            <div class="knowledge-card">
+                <div class="knowledge-icon">🌍</div>
+                <h3 id="earthquakeTitle">แผ่นดินไหว (Earthquake)</h3>
+                <p id="earthquakeText">
+                    การสั่นสะเทือนของพื้นดินจากการเคลื่อนตัวของ
+                    เปลือกโลกหรือรอยเลื่อน
+                </p>
+            </div>
+            <div class="knowledge-card">
+                <div class="knowledge-icon">🌪️</div>
+                <h3 id="stormTitle">พายุ (Storm)</h3>
+                <p id="stormText">
+                    ปรากฏการณ์ลมฟ้าอากาศรุนแรง ซึ่งอาจมีฝนตกหนัก
+                    ลมแรง และคลื่นสูง
+                </p>
+            </div>
+            <div class="knowledge-card">
+                <div class="knowledge-icon">🔥</div>
+                <h3 id="wildfireTitle">ไฟป่า (Wildfire)</h3>
+                <p id="wildfireText">
+                    ไฟที่เกิดขึ้นและลุกลามในพื้นที่ป่า
+                    ส่งผลกระทบต่อระบบนิเวศและคุณภาพอากาศ
+                </p>
+            </div>
+            <div class="knowledge-card">
+                <div class="knowledge-icon">⛰️</div>
+                <h3 id="landslideTitle">ดินถล่ม (Landslide)</h3>
+                <p id="landslideText">
+                    การเคลื่อนตัวของดินหรือหินลงจากพื้นที่ลาดชัน
+                    ซึ่งอาจเกิดหลังฝนตกหนัก
+                </p>
+            </div>
+            <div class="knowledge-card">
+                <div class="knowledge-icon">🌊</div>
+                <h3 id="tsunamiTitle">สึนามิ (Tsunami)</h3>
+                <p id="tsunamiText">
+                    คลื่นทะเลขนาดใหญ่ที่อาจเกิดจากแผ่นดินไหว
+                    หรือการเคลื่อนตัวใต้ทะเล
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="content-section" id="thailand">
+        <h2 id="thailandTitle">ภัยพิบัติที่เคยเกิดขึ้นในประเทศไทย</h2>
+        <p id="thailandIntro">
+            ตัวอย่างเหตุการณ์ภัยพิบัติที่ส่งผลกระทบต่อประเทศไทย
+        </p>
+
+        <div class="event-card">
+            <h3 id="thaiEvent1Title">มหาอุทกภัยประเทศไทย พ.ศ. 2554</h3>
+            <p id="thaiEvent1Text">
+                เหตุการณ์น้ำท่วมครั้งใหญ่ที่ส่งผลกระทบต่อหลายจังหวัด
+                รวมถึงพื้นที่ภาคกลางและกรุงเทพมหานคร
+            </p>
+        </div>
+        <div class="event-card">
+            <h3 id="thaiEvent2Title">แผ่นดินไหวและอาคารสั่นสะเทือน</h3>
+            <p id="thaiEvent2Text">
+                ประเทศไทยได้รับผลกระทบจากแผ่นดินไหวทั้งจากภายใน
+                และบริเวณประเทศใกล้เคียง
+            </p>
+        </div>
+        <div class="event-card">
+            <h3 id="thaiEvent3Title">สึนามิ พ.ศ. 2547</h3>
+            <p id="thaiEvent3Text">
+                คลื่นสึนามิส่งผลกระทบต่อชายฝั่งทะเลอันดามัน
+                ของประเทศไทย
+            </p>
+        </div>
+    </section>
+
+    <section class="content-section" id="world">
+        <h2 id="worldTitle">ตัวอย่างภัยพิบัติทั่วโลก</h2>
+        <p id="worldIntro">
+            ศึกษาเหตุการณ์ภัยพิบัติสำคัญที่เกิดขึ้นในประเทศต่าง ๆ
+        </p>
+
+        <div class="event-card">
+            <h3 id="worldEvent1Title">แผ่นดินไหวและสึนามิ ประเทศญี่ปุ่น พ.ศ. 2554</h3>
+            <p id="worldEvent1Text">
+                แผ่นดินไหวขนาดใหญ่บริเวณชายฝั่งญี่ปุ่น
+                ทำให้เกิดคลื่นสึนามิและสร้างความเสียหายอย่างมาก
+            </p>
+        </div>
+        <div class="event-card">
+            <h3 id="worldEvent2Title">พายุเฮอริเคนแคทรีนา สหรัฐอเมริกา พ.ศ. 2548</h3>
+            <p id="worldEvent2Text">
+                พายุรุนแรงที่สร้างความเสียหายต่อเมืองนิวออร์ลีนส์
+                และพื้นที่ใกล้เคียง
+            </p>
+        </div>
+        <div class="event-card">
+            <h3 id="worldEvent3Title">ไฟป่าออสเตรเลีย พ.ศ. 2562–2563</h3>
+            <p id="worldEvent3Text">
+                ไฟป่าครั้งใหญ่ส่งผลกระทบต่อพื้นที่ธรรมชาติ
+                สัตว์ป่า และชุมชนหลายแห่ง
+            </p>
+        </div>
+    </section>
+
+    <section class="scenario" id="simulation">
+        <h2 id="scenarioTitle">จำลองสถานการณ์น้ำท่วม</h2>
+        <p id="scenarioText">เลือกระดับสถานการณ์ที่ต้องการจำลอง</p>
+
+        <div class="level-buttons">
+            <button class="level-btn" id="level1">ระดับ 1: น้ำท่วมเล็กน้อย</button>
+            <button class="level-btn" id="level2">ระดับ 2: น้ำท่วมปานกลาง</button>
+            <button class="level-btn" id="level3">ระดับ 3: น้ำท่วมรุนแรง</button>
+        </div>
+
+        <div id="simulationArea" hidden>
+            <h3 id="levelTitle"></h3>
+
+            <div class="water-box">
+                <p id="waterLabel">ระดับความรุนแรงของสถานการณ์</p>
+                <div class="water-bar">
+                    <div id="waterLevel"></div>
+                </div>
+                <p id="waterText"></p>
+            </div>
+
+            <h3 id="questionTitle">คุณจะเลือกทำอย่างไร?</h3>
+            <div id="choices"></div>
+            <p id="result" aria-live="polite"></p>
+
+            <button id="restartBtn" class="secondary-btn" hidden>
+                เริ่มระดับนี้ใหม่
+            </button>
+        </div>
+
+        <div class="report-button-area">
+            <button id="reportBtn" hidden>ดูผลสรุปการจำลอง</button>
+        </div>
+
+        <section id="reportArea" hidden>
+            <h2 id="reportTitle">รายงานผลการจำลอง</h2>
+
+            <div class="score-panel">
+                <p id="scoreLabel">คะแนนรวม</p>
+                <h3 id="totalScoreText">0 / 30</h3>
+            </div>
+
+            <div id="levelResults"></div>
+
+            <div class="history-panel">
+                <h3 id="historyTitle">ประวัติการตัดสินใจ</h3>
+                <div id="decisionHistory">
+                    <p>ยังไม่มีประวัติการตัดสินใจ</p>
+                </div>
+            </div>
+
+            <p id="finalMessage"></p>
+            <button id="playAgainBtn">เล่นอีกครั้ง</button>
+        </section>
+    </section>
+
+    <section class="content-section" id="safety">
+        <h2 id="safetyTitle">แนวทางการเตรียมตัวและรับมือภัยพิบัติ</h2>
+        <p id="safetyIntro">
+            การเตรียมความพร้อมล่วงหน้าช่วยลดความเสี่ยง
+            และเพิ่มความปลอดภัยเมื่อเกิดภัยพิบัติ
+        </p>
+
+        <div class="safety-card">
+            <h3 id="safetyFloodTitle">🌊 เมื่อน้ำท่วม</h3>
+            <ul id="safetyFloodList">
+                <li>ติดตามประกาศเตือนภัยจากหน่วยงานทางการ</li>
+                <li>เตรียมเอกสารสำคัญ ยา และสิ่งของจำเป็น</li>
+                <li>หลีกเลี่ยงบริเวณที่มีน้ำท่วมและกระแสน้ำไหล</li>
+                <li>หากมีประกาศอพยพ ให้ปฏิบัติตามคำแนะนำของเจ้าหน้าที่</li>
+            </ul>
+        </div>
+
+        <div class="safety-card">
+            <h3 id="safetyEarthquakeTitle">🌍 เมื่อเกิดแผ่นดินไหว</h3>
+            <ul id="safetyEarthquakeList">
+                <li>หมอบลงและหลบใต้โต๊ะที่แข็งแรง</li>
+                <li>ป้องกันศีรษะและอยู่ห่างจากกระจก</li>
+                <li>เมื่อหยุดสั่น ให้ตรวจสอบความปลอดภัยก่อนออกจากอาคาร</li>
+                <li>ติดตามคำแนะนำจากหน่วยงานทางการ</li>
+            </ul>
+        </div>
+
+        <div class="safety-card">
+            <h3 id="safetyStormTitle">🌪️ เมื่อเกิดพายุ</h3>
+            <ul id="safetyStormList">
+                <li>อยู่ภายในอาคารที่มั่นคง</li>
+                <li>หลีกเลี่ยงต้นไม้ใหญ่และสิ่งปลูกสร้างที่ไม่มั่นคง</li>
+                <li>ติดตามประกาศเตือนภัยและคำแนะนำจากทางการ</li>
+            </ul>
+        </div>
+
+        <p class="safety-note" id="safetyNote">
+            หมายเหตุ: ควรปฏิบัติตามประกาศและคำแนะนำของหน่วยงาน
+            ที่รับผิดชอบในพื้นที่เสมอ
+        </p>
+    </section>
+</main>
+
+<footer>
+    <p id="footerTitle">จำลองภัยพิบัติในประเทศไทย</p>
+    <p id="footerDescription">Educational Disaster Knowledge & Simulation Project</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
